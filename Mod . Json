@@ -1,0 +1,12 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "android": "2.2074",
+    "win": "2.2074"
+  },
+  "id": "thinkingspace36.ai-decor",
+  "name": "AI Decor Assistant",
+  "version": "v1.0.0",
+  "developer": "thinkingspace36-a11y",
+  "description": "AI Decor Assistant"
+}
